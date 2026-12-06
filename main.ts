@@ -1,5 +1,6 @@
 // Structural projection: each game gets a spike-resistant level and a log-linear growth rate,
 // projected 30 days with staying-power decay; weeks with near-zero platform drift answer empty.
+// The returned list length is chosen to be expected-score-maximizing under the contest's discounted-gain formula.
 // Undervisited Radar forecaster: ranks the games under 25,000 visits most likely to pass 100,000 visits
 // within 30 days of a snapshot. Reads each /input/<id>.in snapshot and writes {"ranked":[...]} to
 // /output/<id>.out (at most 10 ids, likeliest first; an empty list when the week looks like one where
